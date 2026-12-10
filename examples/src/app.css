@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@source "../../soft-liquid-glass-ui/assets/components";
+@source "../../soft-liquid-glass-ui/assets/effects";
+@source "../../soft-liquid-glass-ui/assets/demo/feel-showcase-page.tsx";
+@source "./";
+@import "../../soft-liquid-glass-ui/assets/tokens.css";
+@import "../../soft-liquid-glass-ui/assets/theme.css";
+
+html { background: var(--lg-studio-bottom); }
+body { margin: 0; overflow-x: clip; }

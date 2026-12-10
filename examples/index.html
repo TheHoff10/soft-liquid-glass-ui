@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-variant="lumen">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%PAGE_TITLE%</title>
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Live reference for the soft-liquid-glass-ui skill (TheHoff10/soft-liquid-glass-ui).">
+<script>
+  // Resolve the theme before first paint: saved choice > host's data-theme > system.
+  (function () {
+    var d = document.documentElement, saved = null;
+    try { saved = localStorage.getItem("orbit-theme"); } catch (e) {}
+    window.__viewerTheme = d.getAttribute("data-theme");
+    var mode = saved || "system";
+    var dark = mode === "dark" || (mode === "system" && (window.__viewerTheme ? window.__viewerTheme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches));
+    d.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="%PAGE_ENTRY%"></script>
+</body>
+</html>

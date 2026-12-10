@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "lib": ["DOM", "ES2022"],
+    "paths": {
+      "@/components/glass/effects": ["../soft-liquid-glass-ui/assets/effects/index.ts"],
+      "@/components/glass": ["../soft-liquid-glass-ui/assets/components/index.ts"],
+      "@/lib/utils": ["../soft-liquid-glass-ui/assets/lib/utils.ts"],
+      "@demo/*": ["../soft-liquid-glass-ui/assets/demo/*"]
+    },
+    "types": []
+  },
+  "include": ["src", "../soft-liquid-glass-ui/assets/demo/feel-showcase-page.tsx"]
+}
